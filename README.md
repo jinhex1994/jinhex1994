@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm He Jin
 
-<!--
-**jinhex1994/jinhex1994** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent creator building AI-agent workflows for everyday automation.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Agent-driven workflows for social content distribution and account operations
+- Prototyping small automation tools and bots with coding agents and LLM APIs
+- Exploring agent workflows that combine research, browser actions, and scheduled follow-ups
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- AI agents and automation
+- Grok Build, Grok API, and Grok Bot
+- Practical tools that take real multi-step work off people's plates
+
+## Find me
+- X: https://x.com/jinhex1994
+- GitHub: https://github.com/jinhex1994
